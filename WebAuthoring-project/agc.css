@@ -1,0 +1,331 @@
+* {
+    box-sizing: border-box;
+}
+  
+/* Websites: 
+https://www.siegemedia.com/contrast-ratio#%2309152b-on-%23b1e7ff
+https://colors.artyclick.com/color-name-finder/
+*/
+
+/* Color Reference */
+html {
+    --aa-black-pearl: #09152b; /* Text */
+    --aa-green-vouge: #082751;
+    --aa-regal-blue: #063977; /* BackgroundOther / TextHeader */ 
+    --aa-science-blue: #035cc2; 
+    --aa-water-blue: #0286df; /* Hover */
+    --aa-artyclick-sky-blue: #00b0fc;
+    --aa-turquoise-blue: #76d5fe;
+    --aa-light-blue: #b1e7ff; /* Text Background */
+    --aa-alice-blue: #ecf9ff; /* TextOther */
+}
+
+/* Font Reference 
+'Courier New', Courier, monospace - for headers
+'consolas', monospace - body text 
+*/
+
+
+  
+header, nav, #navbar, main, footer {
+    display: block;
+ }
+
+ 
+body {
+    margin: 0;
+    background-color: var(--aa-regal-blue);
+    color: var(--aa-black-pearl);
+    font-family: 'consolas', monospace;
+  }
+  
+  header {
+    background-color: var(--aa-regal-blue);
+    color: var(--aa-alice-blue);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+    margin: 0;
+    padding-left: 10px;
+  }
+  
+  h1 {
+    line-height: 76px;
+    height: 76px;
+    padding-right: 10px; 
+    margin: 0;
+  }
+  
+  h2 {
+    color: var(--aa-regal-blue);
+    font-family: 'Courier New', Courier, monospace;
+  }
+  
+ 
+  a {
+    color: var(--aa-regal-blue);
+  }
+  a:visited {
+    color: hsl(197,55%,51%);
+  }
+  a:hover {
+    background-color: hsl(32,10%,95%);
+  }
+  
+  /* hmbgr itself */
+  a.hmbgr {
+    background-color: var(--aa-regal-blue);
+    color: hsl(32,10%,95%);
+    padding: 0.95em;
+    position: absolute;
+    right: 0;
+    top: 0;
+    display: none;
+  }
+  
+  a.hmbgr:hover {
+    background-color: var(--aa-light-blue);
+    color: var(--aa-black-pearl);
+  }
+  
+  nav {
+    background-color: var(--aa-artyclick-sky-blue);
+    font-weight: bold;
+    border: 2px solid var(--aa-water-blue);
+    padding: 0.2em;
+  
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+  }
+  
+  nav a {
+    text-decoration: none;
+    padding: 0 0.5em 0 0.5em;
+    font-size: 1.2em;
+  }
+  
+  /* Changes hmbrg style and normal*/ 
+  nav a:link {
+    color: var(--aa-black-pearl);
+  }
+  
+  nav a:visited {
+    color: var(--aa-black-pearl);
+  }
+  
+  nav a:hover {
+    background-color: var(--aa-light-blue);
+  }
+  
+  nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav li {
+    display: inline-block
+  }
+  
+  .menu-chosen {
+    background-color: white
+  }
+  
+  main {
+    display: block;
+    background-color: #fff;
+    padding: 1px 20px 20px 20px
+  }
+
+  
+dt {
+    font-weight: bold;
+    color: var(--aa-black-pearl);
+    border-bottom: 2px solid var(--aa-science-blue);
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+  
+dd {
+    margin-bottom: .75em;
+  }  
+  
+  footer {
+    font-size: .70em;
+    font-style: italic;
+    padding: 0;
+    background-color: hsl(197, 68%, 35%);
+    color: hsl(195, 29%, 97%);
+  }
+  
+  footer a {
+    color: hsl(32, 25%, 65%);
+    text-decoration: none;
+  }
+  
+  footer a:hover {
+    background-color: hsl(197, 35%, 45%);
+    color: hsl(32, 25%, 65%);
+  }
+  
+  table { 
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse; 
+  }
+  
+  th { 
+    padding: 5px; 
+    background: var(--aa-regal-blue); 
+    color: white; 
+  }
+  
+  td { 
+    padding: 5px; 
+    border: 2px solid  var(--aa-science-blue); 
+    text-align: center;
+  }
+  
+  tr:nth-child(even) { 
+    background-color: var(--aa-alice-blue); 
+  }
+  
+  table tr:last-child td { 
+    border-bottom: 0; 
+  }
+  
+  table tr td:first-child { 
+    border-left: 0; 
+  }
+  
+  table tr td:last-child { 
+    border-right: 0; 
+  }
+  
+  .leftJustify { 
+    text-align: left; 
+  }
+  
+  .rightJustify {
+    text-align: right;
+  }
+  
+  label.error {
+    text-align: left;
+    margin-top: 5px;
+    font: italic 0.9em Arial;
+    color: red;
+  }
+  
+  /* Breakpoint stuff */
+  #mobile {
+    display: none;
+  }
+  
+  #desktop {
+    display: inline;
+  }
+  
+  /* Triggers when screen width less than 768*/
+  @media only screen and (max-width: 768px) {
+    h1 {
+      line-height: 51px;
+      padding-right: 1.75em;
+      height: 51px;
+      margin: 0;
+      font-size: 1.5em;
+    }
+  
+    nav {
+      padding: 0;
+    }
+  
+    nav a {
+      display: block;
+      padding: 0.2em;
+      font-size: 1em;
+    }
+  
+    nav ul {
+      margin: 0;
+      padding: 0;
+    }
+  
+    nav li {
+      display: block;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      border-bottom: 1px solid #fff;
+    }
+  
+    nav li:last-child {
+      border-bottom: 0px;
+    }
+  
+    main {
+      padding: 0.4em;
+    }
+  
+    #mobile {
+      display: inline;
+    }
+  
+    a.hmbgr {
+      display: block;
+    }
+  
+    #navbar {
+      display: none;
+    }
+  
+    #desktop {
+      display: none;
+    }
+  
+  
+  }
+  
+  
+  #addy {
+    text-align: left;
+    float: left;
+    margin: 0;
+    padding: 2em;
+  }
+  
+  #copy {
+    text-align: right;
+    float: right;
+    margin: 0;
+    padding: 2em;
+  }
+  
+  .grid-container{
+    display: inline-grid;
+    margin-left: auto;
+    margin-right: auto;
+    grid-template-columns: auto auto;
+    background-color: hsl(32, 10%, 95%);
+    padding: 10px;
+    grid-column-gap: 5px;
+    grid-row-gap: 10px; 
+  }
+  
+  .captitle {
+    color: hsl(197, 16%, 22%);
+    font-weight: bold;
+  }
+  
+  @media only screen and (max-width: 580px) {
+    .mob-video {
+      width: 420px;
+      height: 236px;
+    }
+  
+    .mob-scratch {
+      width: 363px;
+      height: 302px;
+    }
+  }
+  

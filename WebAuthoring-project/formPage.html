@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  
+<head>
+  <title>Forms</title>
+  <meta charset="utf-8">
+  <link rel="icon" href="media/other/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="agc.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="agc.js"></script>
+</head>
+  
+<body>
+  <header>
+    <h1>Forms</h1>
+    <a class="hmbgr" onclick="toggleNavBar()"> <i class="fa fa-bars"> </i> </a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" title="Go to Home">Home</a></li>
+      <li><a href="popularGames.html" title="Go to Popular Games">Popular Games</a></li>
+      <li><a href="consoles.html" title="Go to Conoles">Consoles</a></li>
+      <li><a href="acronyms.html" title="Go to Gaming Acronyms">Acronyms</a></li>
+      <li><a href="funFacts.html" title="Go to Fun Facts">Fun Facts</a></li>
+      <li><a href="genres.html" title="Go to Genres">Genres</a></li>
+      <li><a href="formPage.html" class="menu-chosen" title="Go to Fun Fact and Genre Forms">Forms</a></li>
+    </ul>
+  </nav>
+
+
+
+  <main>
+    <h2>User Submissions</h2>
+
+    <!--Number is added to each label indicating form number-->
+    <div style="text-align: center;">
+        <p>Required information is marked with an asterisk (*).</p>
+        <p><em><strong>After hitting submit on either from, data not submitted from the other will be reset</strong></em></p>
+        <p>Fun Fact Submission</p>
+    
+        <form id="frm">
+        <div class="grid-container">
+          <div class="rightJustify">
+            <label for="myFName1"> First Name: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myFName1" name="myFName1">
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myLName1"> Last Name: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myLName1" name="myLName1">
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myEmail1">* E-mail: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="email" id="myEmail1" name="myEmail1" required>
+          </div>
+
+          <div class="rightJustify">
+            <label for="myFF1">* Fun Fact: </label>
+          </div>
+          <div class="leftJustify">
+            <textarea id="myFF1" name="myFF1" rows="3" cols="50" required></textarea>
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myComments1"> Comments: </label>
+          </div>
+          <div class="leftJustify">
+            <textarea id="myComments1" name="myComments1" rows="3" cols="50"></textarea>
+          </div>
+    
+          <div class="rightJustify">
+            &nbsp;
+          </div>
+          <div class="leftJustify">
+            <input type="submit" id="mySubmit1" value="Submit">
+          </div>
+        </div>
+        </form>
+        </div>
+
+        <br>
+        <br>
+
+    <div style="text-align: center;">
+        <p>Genre Submission</p>
+    
+        <form id="frm">
+        <div class="grid-container">
+          <div class="rightJustify">
+            <label for="myFName2"> First Name: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myFName2" name="myFName2">
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myLName2"> Last Name: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myLName2" name="myLName2">
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myEmail2">* E-mail: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="email" id="myEmail2" name="myEmail2" required>
+          </div>
+              
+          <div class="rightJustify">
+            <label for="myGenre2">* Genre: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myGenre2" name="myGenre2" required>
+          </div>
+
+          <div class="rightJustify">
+            <label for="myD2">* Describe Game Genre: </label>
+          </div>
+          <div class="leftJustify">
+            <textarea id="myD2" name="myD2" rows="3" cols="50" required></textarea>
+          </div>
+
+          <div class="rightJustify">
+            <label for="myGames2">* Games with said genre: </label>
+          </div>
+          <div class="leftJustify">
+            <input type="text" id="myGames2" name="myGames2" required>
+          </div>
+    
+          <div class="rightJustify">
+            <label for="myComments2"> Comments: </label>
+          </div>
+          <div class="leftJustify">
+            <textarea id="myComments2" name="myComments2" rows="3" cols="50"></textarea>
+          </div>
+    
+          <div class="rightJustify">
+            &nbsp;
+          </div>
+          <div class="leftJustify">
+            <input type="submit" id="mySubmit2" value="Submit">
+          </div>
+        </div>
+        </form>
+        
+    
+        <script>
+          $("#frm").validate();  // validate frm form elements
+    
+          $(function () {
+            $('#frm').submit(function () {  // redefine submit for frm
+                if($(this).valid()) {  // if this form is valid
+                    captureFormData(this);  // send it to captureFormData
+                }
+            });
+          });
+        </script>
+
+    
+
+  </main>
+
+  <footer> 
+
+    <p id="addy">
+      Ant's Game Corner<br>
+      Tampa <br>
+      Florida
+    </p>
+
+    <p id="copy">
+      &copy; 2025 Ants Game Corner<br>
+      <a href="amagnani@hawkmail.hccfl.edu" title="Send e-mail to amagnani@hawkmail.hccfl.edu">amagnani@hawkmail.hccfl.edu</a><br>
+      
+      <span id="mobile"> <a href="tel:727-637-9319"> 
+        <i class="fa fa-phone"> </i>727-637-9319</a> </span>
+      <span id="desktop">727-637-9319</span>
+    </p>
+  
+  </footer>
+
+
+</body>
+</html>
